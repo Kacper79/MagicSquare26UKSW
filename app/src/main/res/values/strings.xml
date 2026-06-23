@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MagicNumber</string>
+    <string name="levelRangeHint">1-9</string>
+    <string name="game_result_success">Last game: won</string>
+    <string name="game_result_failure">Last game: lost</string>
+    <string name="input_level_number_text">Choose Level (1-9):</string>
+    <string name="input_level_nan">This is not a number</string>
+    <string name="input_level_outside_range">Level must be between 1 and 9</string>
+    <string name="rules">Game\'s rules</string>
+    <string name="submit_solution">Submit solution</string>
+    <string name="exit_game">Exit level</string>
+    <string name="choose_level">Dzien dobry</string>
+    <string name="start_game">Start new level</string>
+    <string name="last_result_default" />
+    <string name="home_message">Dzien dobry</string>
+    <string name="open_game_home">Play Magic Number</string>
+    <string name="game_status_success">Solution is correct</string>
+    <string name="game_status_incorrect_sum">Column sums are not correct</string>
+    <string name="game_status_incorrect_sum2">Row sums are incorrect</string>
+    <string name="game_status_all">You must fill all the neccessary numbers</string>
+    <string name="game_status_once">You can only use a number once</string>
+    <string name="game_status_larger9">Numbers larger than 9 are not allowed</string>
+    <string name="game_status_less1">Numbers less than 1 are not allowed</string>
+    <string name="game_status_nan">Some cell contains not a number value</string>
+    <string name="game_status_empty">Some cell is empty</string>
+</resources>
